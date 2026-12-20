@@ -9,6 +9,7 @@ const {
 
 export default createModuleFederationConfig({
   name: 'shell',
+  shareStrategy: 'loaded-first',
   remotes: {
     market_data_mfe: `market_data_mfe@${MARKET_DATA_URL}/mf-manifest.json`,
     portfolio_mfe: `portfolio_mfe@${PORTFOLIO_URL}/mf-manifest.json`,
