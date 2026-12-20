@@ -9,10 +9,10 @@ export default defineConfig({
     host: '127.0.0.1',
     port: 5012,
     strictPort: true,
-    allowedHosts: ['portfolio.local-fintech.com'],
-    cors: { origin: ['http://shell.local-fintech.com:5010'] },
+    allowedHosts: ['portfolio.local-fintech-federation.com'],
+    cors: { origin: ['http://shell.local-fintech-federation.com:5010'] },
   },
   dev: {
-    assetPrefix: 'http://portfolio.local-fintech.com:5012/',
+    assetPrefix: 'http://portfolio.local-fintech-federation.com:5012/',
   },
 });

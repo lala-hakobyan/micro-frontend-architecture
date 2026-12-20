@@ -1,10 +1,10 @@
 import { createModuleFederationConfig } from '@module-federation/rsbuild-plugin';
 
 const {
-  MARKET_DATA_URL = 'http://market-data.local-fintech.com:5011',
-  PORTFOLIO_URL = 'http://portfolio.local-fintech.com:5012',
-  TRADING_URL = 'http://trading.local-fintech.com:5013',
-  MARKET_DATA_DETAILS_URL = 'http://market-data-details.local-fintech.com:5014',
+  MARKET_DATA_URL = 'http://market-data.local-fintech-federation.com:5011',
+  PORTFOLIO_URL = 'http://portfolio.local-fintech-federation.com:5012',
+  TRADING_URL = 'http://trading.local-fintech-federation.com:5013',
+  MARKET_DATA_DETAILS_URL = 'http://market-data-details.local-fintech-federation.com:5014',
 } = process.env;
 
 export default createModuleFederationConfig({

@@ -1,11 +1,23 @@
-import './App.css';
+import './app/globals.css';
 import { BrowserRouter, Route, Routes } from 'react-router';
+import Header from './app/layout/Header';
+import PortfolioPage from './app/features/PortfolioPage';
 
 const App = () => {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<div className="content">This is Portfolio</div>} />
+        <Route
+          path="/"
+          element={
+            <div className="min-h-full flex flex-col antialiased">
+              <Header />
+              <main className="container mx-auto flex flex-col items-center p-6">
+                <PortfolioPage />
+              </main>
+            </div>
+          }
+        />
       </Routes>
     </BrowserRouter>
   );

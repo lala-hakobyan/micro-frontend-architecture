@@ -1,11 +1,24 @@
-import './App.css';
-import { BrowserRouter, Route, Routes } from 'react-router';
+import './app/globals.css';
+import { BrowserRouter, Route, Routes, useParams } from 'react-router';
+import Header from './app/layout/Header';
+import AssetDetailsPage from './app/features/AssetPage';
+
+const MarketDataDetailsRoute = () => {
+  const { id = '' } = useParams();
+
+  return (
+    <div className="min-h-full flex flex-col antialiased">
+      <Header />
+      <AssetDetailsPage assetId={id} />
+    </div>
+  );
+};
 
 const App = () => {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/:id" element={<div className="content">This is Market Data Details</div>} />
+        <Route path="/:id" element={<MarketDataDetailsRoute />} />
       </Routes>
     </BrowserRouter>
   );
