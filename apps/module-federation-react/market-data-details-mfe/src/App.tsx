@@ -1,4 +1,5 @@
 import './app/globals.css';
+import { useEffect } from 'react';
 import { BrowserRouter, Route, Routes, useParams } from 'react-router';
 import Header from './app/layout/Header';
 import AssetDetailsPage from './app/features/AssetPage';
@@ -15,6 +16,10 @@ const MarketDataDetailsRoute = () => {
 };
 
 const App = () => {
+  useEffect(() => {
+    document.title = 'Asset Details MFE: Fintech Federation App';
+  }, []);
+
   return (
     <BrowserRouter>
       <Routes>

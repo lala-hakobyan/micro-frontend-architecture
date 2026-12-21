@@ -33,8 +33,7 @@ export function waitForNextPaint() {
 let lcpRegistered = false;
 
 export function waitForLcp() {
-  if (lcpRegistered || performance.getEntriesByType('largest-contentful-paint').length > 0) {
-    lcpRegistered = true;
+  if (lcpRegistered) {
     return Promise.resolve();
   }
 
@@ -51,8 +50,4 @@ export function waitForLcp() {
 
     observer.observe({ type: 'largest-contentful-paint', buffered: true });
   });
-}
-
-export function hasRegisteredLcp() {
-  return lcpRegistered || performance.getEntriesByType('largest-contentful-paint').length > 0;
 }

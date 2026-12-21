@@ -1,9 +1,14 @@
 import './app/globals.css';
+import { useEffect } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router';
 import Header from './app/layout/Header';
 import PortfolioPage from './app/features/PortfolioPage';
 
 const App = () => {
+  useEffect(() => {
+    document.title = 'Portfolio MFE: Fintech Federation App';
+  }, []);
+
   return (
     <BrowserRouter>
       <Routes>

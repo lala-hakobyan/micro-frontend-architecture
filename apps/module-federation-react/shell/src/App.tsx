@@ -3,17 +3,16 @@ import { useEffect } from 'react';
 import { createRemoteAppComponent } from '@module-federation/bridge-react';
 import { loadRemote } from '@module-federation/enhanced/runtime';
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router';
-import { attachHoverPreload } from './hoverPreload';
-import { isPreloadEnabled } from './preloadConfig';
-import { preloadPredictedNextRemote } from './remotePreload';
+import { attachHoverPreload } from './features/preload/hoverPreload';
+import { isPreloadEnabled } from './features/preload/preloadConfig';
+import { preloadPredictedNextRemote } from './features/preload/remotePreload';
 import {
-  hasRegisteredLcp,
   markRemoteLoading,
   markRemoteReady,
   waitForLcp,
   waitForNextPaint,
   waitForRemoteReady,
-} from './remoteReady';
+} from './features/preload/remoteReady';
 
 const createRemote = (id: string, label: string) =>
   createRemoteAppComponent({
@@ -56,11 +55,7 @@ const PredictiveRemotePreload = () => {
 
     const startPredictedPreload = async () => {
       await waitForRemoteReady();
-
-      if (!hasRegisteredLcp()) {
-        await waitForLcp();
-      }
-
+      await waitForLcp();
       await waitForNextPaint();
 
       if (!cancelled) {

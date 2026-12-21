@@ -1,4 +1,4 @@
-import { preloadConfig } from './preloadConfig';
+import { preloadConfig } from '../preload/preloadConfig';
 import { getRemoteForPath, isRemotePrerendered, preloadRemoteByName } from './remotePreload';
 
 function getLinkFromEvent(event: Event) {

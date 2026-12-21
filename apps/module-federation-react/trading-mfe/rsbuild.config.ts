@@ -5,6 +5,9 @@ import moduleFederationConfig from './module-federation.config';
 
 export default defineConfig({
   plugins: [pluginReact(), pluginModuleFederation(moduleFederationConfig)],
+  html: {
+    title: 'Trading MFE: Fintech Federation App',
+  },
   server: {
     host: '127.0.0.1',
     port: 5013,
