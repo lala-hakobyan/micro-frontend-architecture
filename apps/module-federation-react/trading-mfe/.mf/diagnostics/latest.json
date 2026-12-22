@@ -1,0 +1,10 @@
+{
+  "latestErrorEvent": {
+    "code": "TYPE-001",
+    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"C:\\\\nvm4w\\\\nodejs\\\\node.exe C:\\\\GIT\\\\PERSONAL\\\\micro-frontend-architecture\\\\apps\\\\module-federation-react\\\\node_modules\\\\.pnpm\\\\typescript@5.9.3\\\\node_modules\\\\typescript\\\\bin\\\\tsc --project C:\\\\GIT\\\\PERSONAL\\\\micro-frontend-architecture\\\\apps\\\\module-federation-react\\\\trading-mfe\\\\node_modules\\\\.federation\\\\tsconfig.44dfeea7445cad6c120186bc07e2861a.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
+    "args": {
+      "cmd": "C:\\nvm4w\\nodejs\\node.exe C:\\GIT\\PERSONAL\\micro-frontend-architecture\\apps\\module-federation-react\\node_modules\\.pnpm\\typescript@5.9.3\\node_modules\\typescript\\bin\\tsc --project C:\\GIT\\PERSONAL\\micro-frontend-architecture\\apps\\module-federation-react\\trading-mfe\\node_modules\\.federation\\tsconfig.44dfeea7445cad6c120186bc07e2861a.json"
+    },
+    "timestamp": 1797971057295
+  }
+}

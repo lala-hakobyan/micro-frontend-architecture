@@ -3,3 +3,8 @@
 
 # build output
 **/dist/
+**/*.d.ts
+!**/env.d.ts
+
+# Logs
+**/.mf/
